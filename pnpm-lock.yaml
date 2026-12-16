@@ -5,7 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  undici@>=7.0.0 <7.29.1: '>=7.29.1 <8.0.0'
+  undici@>=7.0.0 <7.30.4: '>=7.30.4 <8.0.0'
   fast-uri@>=3.0.0 <3.1.8: '>=3.1.8 <4.0.0'
   prosemirror-view@<1.42.3: '>=1.42.3 <2.0.0'
   sharp@<0.35.5: '>=0.35.5 <0.36.0'
@@ -2142,8 +2142,8 @@ packages:
   undici-types@5.26.5:
     resolution: {integrity: sha512-JlCMO+ehdEIKqlFxk6IfVoAUVmgz7cU7zD/h9XZ0qzeosSHmUJVOzSQvvYSYWXkFXC+IfLKSIffhv0sVZup6pA==}
 
-  undici@7.30.2:
-    resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
+  undici@7.30.5:
+    resolution: {integrity: sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA==}
     engines: {node: '>=20.18.1'}
 
   unenv@2.0.0-rc.24:
@@ -2361,7 +2361,7 @@ snapshots:
       '@cspotcode/source-map-support': 0.8.1
       chalk: 5.3.0
       dotenv: 16.3.1
-      undici: 7.30.2
+      undici: 7.30.5
 
   '@cspotcode/source-map-support@0.8.1':
     dependencies:
@@ -4039,7 +4039,7 @@ snapshots:
     dependencies:
       '@cspotcode/source-map-support': 0.8.1
       sharp: 0.35.5
-      undici: 7.30.2
+      undici: 7.30.5
       workerd: 1.20261129.1
       ws: 8.23.1
       youch: 4.1.0-beta.10
@@ -4052,7 +4052,7 @@ snapshots:
     dependencies:
       '@cspotcode/source-map-support': 0.8.1
       sharp: 0.35.5
-      undici: 7.30.2
+      undici: 7.30.5
       workerd: 1.20261201.1
       ws: 8.23.1
       youch: 4.1.0-beta.10
@@ -4409,7 +4409,7 @@ snapshots:
 
   undici-types@5.26.5: {}
 
-  undici@7.30.2: {}
+  undici@7.30.5: {}
 
   unenv@2.0.0-rc.24:
     dependencies:
@@ -4530,7 +4530,7 @@ snapshots:
       esbuild: 0.28.2
       miniflare: 5.20261201.0-beta
       path-to-regexp: 6.3.0
-      undici: 7.30.2
+      undici: 7.30.5
       unenv: 2.0.0-rc.24
       workerd: 1.20261201.1
     optionalDependencies:
